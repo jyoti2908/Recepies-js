@@ -32,7 +32,118 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+.header {
+  height: 52px;
+  background-color: #504f4f;
+  position: sticky;
+  z-index: 10;
+  top: 0;
+}
+
+.nav-links {
+  gap: 20px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+a {
+  color: white;
+  margin-top: 3px;
+  text-decoration: none;
+}
+
+.login {
+  margin-left: 1110px;
+  color: white;
+  margin-top: -30px;
+}
+
+.img {
+  margin-top: -19px;
+}
+
+.loginImg {
+  width: 20px;
+  height: 20px;
+  margin-left: 1210px;
+}
+
+.main {
+  height: 600px;
+}
+
+.holder {
+  display: flex;
+  flex-flow: wrap;
+  margin-left: 21px;
+  gap: 2pc;
+}
+
+.card {
+    border: 2px solid whitesmoke;
+    box-shadow: 2px 2px 2px whitesmoke;
+    height: 440px;
+    width: 320px;
+    box-shadow: 7px 6px 14px rgba(0, 0, 0, 1.3);
+    margin-left:10px;
+}
+
+.image {
+    height: 216px;
+    width: 220px;
+    margin-top: 53px;
+    box-shadow: 13px 11px 11px rgba(0, 0, 0, 1.4);
+    border-radius: 109px;
+}
+
+.mainFooter {
+  position: sticky;
+  bottom: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.iconFooter {
+  background-color:#504f4f;
+  margin-top: -20px;
+     height: 89px;
+}
+
+.follow {
+  color: white;
+  padding: 7px;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+
+.certified {
+  margin-top: -1px;
+  color: white;
+  font-size: 12px;
+  font-family: cursive;
+}
+
+.icon {
+    padding: 1px;
+    margin-top: -20px;
+    height: 25px;
+}
+
+.leftClick{
+  height: 43px;
+    width: 42px;
+    background-color: lightgrey;
+    border: none;
+    margin-top: 186px;
+    border-radius: 22px;
 }
