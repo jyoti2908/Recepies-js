@@ -29,8 +29,6 @@ function ProductList() {
             ))}
             <button className = "leftClick" onClick={handleRightClick} disabled={index === products.length-1}><FaArrowRight/></button>
         </div>
-
     )
-
 }
 export default ProductList;

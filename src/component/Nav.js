@@ -1,20 +1,23 @@
 import { Link } from "react-router-dom";
+import { FaCookieBite } from 'react-icons/fa';
+import { BiSolidLogInCircle } from 'react-icons/bi';
 
 function Nav() {
   return (
     <div className="header">
+      <div className="navLogo">
+        <FaCookieBite/>
+        </div> 
       <div className="nav-links">
         <Link to="/">HOME</Link>
-        <Link to = "/about">ABOUT</Link>
+        <Link to="/about">ABOUT</Link>
         <Link to="/contact">CONTACT US</Link>
         <Link to="/blog">BLOG</Link>
-        <Link to ="recepies">RECEPIES</Link>
+        <Link to="/recipes">RECIPES</Link>
       </div>
       <div className="login">
         <a href="#">LOGIN</a>
-      </div>
-      <div className="img">
-        <img className="loginImg" src="login.png" alt="logo" />
+        <BiSolidLogInCircle />
       </div>
     </div>
   );
