@@ -8,8 +8,8 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import About from './pages/about'
 import Contact from './pages/contact';
 import Blog from './pages/blog';
-
 import Login from './pages/login';
+
 function App() {
   return (
     <div className="App">

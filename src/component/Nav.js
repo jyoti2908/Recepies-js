@@ -16,7 +16,7 @@ function Nav() {
         <Link to="/recipes">RECIPES</Link>
       </div>
       <div className="login">
-        <a href="#">LOGIN</a>
+        <Link to="/login">LOGIN</Link>
         <BiSolidLogInCircle />
       </div>
     </div>

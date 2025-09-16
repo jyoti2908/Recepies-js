@@ -39,29 +39,29 @@
 }
 
 .header {
-    height: 52px;
-    background-color: #504f4f;
-    position: sticky;
-    z-index: 10;
-    top: 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-        padding: 0px 24px;
+  height: 52px;
+  background-color: #504f4f;
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 24px;
 }
 
-.navLogo{
-justify-content: flex-start;
+.navLogo {
+  justify-content: flex-start;
 }
 
-.navLogo svg{
+.navLogo svg {
   height: 30px;
-    width: 30px;
+  width: 30px;
 }
 
 .nav-links {
-     gap: 20px;
-    display: flex;
+  gap: 20px;
+  display: flex;
 }
 
 a {
@@ -73,17 +73,17 @@ a {
 .login {
   color: white;
   display: flex;
-   gap:10px;
-    align-items: center;
+  gap: 10px;
+  align-items: center;
 }
 
 .img {
   margin-top: -19px;
 }
 
-.login svg{
-     width: 28px;
-    height: 60px;
+.login svg {
+  width: 28px;
+  height: 60px;
 }
 
 .main {
@@ -151,8 +151,8 @@ body {
 } */
 
 .icon svg {
-    height: 21px;
-    width: 23px;
+  height: 21px;
+  width: 23px;
 }
 
 .leftClick {
@@ -174,8 +174,8 @@ body {
 }
 
 .aboutus {
-      margin-top: 6px;
-    padding: 25px;
+  margin-top: 6px;
+  padding: 25px;
   font-size: 28px;
   font-weight: 600;
 }
@@ -194,69 +194,69 @@ body {
 }
 
 .aboutFooter {
-    background-color: black;
-    height: 75px;
-    padding: 17px 7px;
+  background-color: black;
+  height: 75px;
+  padding: 17px 7px;
 }
 
 .reserved {
-    color: white;
-    text-align: center;
-    font-size: 13px;
-    padding: 39px;
+  color: white;
+  text-align: center;
+  font-size: 13px;
+  padding: 39px;
 }
 
-.details{
-      display: flex;
-    justify-content: center;
-    gap: 50px;
+.details {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
 }
 
 .mailButton {
-     border-radius: 20px;
-    text-align: center;
-    background-color: lightgrey;
-    border: none;
-    height: 27px;
-    width: 200px;
+  border-radius: 20px;
+  text-align: center;
+  background-color: lightgrey;
+  border: none;
+  height: 27px;
+  width: 200px;
 }
 
-.submit{
-    background-color: #337ab7;
-    width: 469px;
-    height: 35px;
-    border-radius: 21px;
-    border: none;
-    color: white;
+.submit {
+  background-color: #337ab7;
+  width: 469px;
+  height: 35px;
+  border-radius: 21px;
+  border: none;
+  color: white;
 }
 
-.mainSubmit{
-    padding: 15px 40px;
+.mainSubmit {
+  padding: 15px 40px;
 }
 
-.contactFoot{
-     background-color: lightgray;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 23px 160px;
-    width: 50%;
-    margin-left: 156px;
+.contactFoot {
+  background-color: lightgray;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 23px 160px;
+  width: 50%;
+  margin-left: 156px;
 
 }
 
 .woman svg {
-  height:40px;
-  width:40px;
+  height: 40px;
+  width: 40px;
 }
 
 .contactFoot {
-position: absolute;
-    bottom: 73px;
-    gap:79px;
+  position: absolute;
+  bottom: 73px;
+  gap: 79px;
 }
 
-.blue{
+.blue {
   height: 200px;
   background-color: #337ab7;
   margin-top: 107px;
@@ -266,40 +266,95 @@ position: absolute;
   position: relative;
 }
 
-.remarks{
+.remarks {
   margin-top: -37px;
 }
 
 .rev {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: -29px;
-    margin-left: 27px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: -29px;
+  margin-left: 27px;
 
 }
 
 .revOne {
-      border: 1px solid grey;
-    width: 403px;
-    height: 241px;
-    text-align: center;
+  border: 1px solid grey;
+  width: 403px;
+  height: 241px;
+  text-align: center;
 }
 
 .revOne::first-letter {
-color: orange;
-font-size: 40px;
+  color: orange;
+  font-size: 40px;
 }
 
 .manImage {
-width:50px;
-height:48px;
-border-radius:35px;
-margin-left: 240px;
-    margin-top: -9px;
+  width: 50px;
+  height: 48px;
+  border-radius: 35px;
+  margin-left: 240px;
+  margin-top: -9px;
 }
 
 h5 {
-    text-align: right;
-    padding: 0px 24px;
-    margin-top: -3px;
+  text-align: right;
+  padding: 0px 24px;
+  margin-top: -3px;
+}
+
+.loginNext {
+  border-radius: 7px;
+  background-color: #a2a7a5;
+  margin-top: 35px;
+  height: 38px;
+  width: 85px;
+  border: none;
+  color: white;
+}
+
+.sign {
+  border-radius: 7px;
+  background-color: #a2a7a5;
+  margin-top: 35px;
+  height: 38px;
+  width: 85px;
+  border: none;
+  color: white;
+  margin-left: 37px;
+}
+
+.loginForm{
+    height: 200px;
+    width: 432px;
+    background-color: lightslategrey;
+    margin-left: 413px;
+    margin-top: 19px;
+    border-radius: 14px;
+        margin-bottom: 100px;
+}
+
+.name {
+ margin-top: 20px;
+    height: 27px;
+    width: 289px;
+    text-align: center;
+    border-radius: 8px;
+    border: none;
+}
+
+.submit{
+border-radius: 20px;
+    background-color: #171918;
+    margin-top: 35px;
+    height: 32px;
+    width: 83px;
+    border: none;
+    color: white;
+        margin-left: 23px;
+}
+
+.success{
+  color:greenyellow;
 }
