@@ -23,12 +23,12 @@ function Login() {
             alert("Password should be of atleast 6 digits")
         } else {
             setShowMessage(true)
-            setTimeout(() => {
-                setShowMessage(false);
-                setShowLoginForm(false);
-                setUserName('');
-                setUserPassword('');
-            }, 1000)
+            // setTimeout(() => {
+            //     setShowMessage(false);
+            //     setShowLoginForm(false);
+            //     setUserName('');
+            //     setUserPassword('');
+            // }, 1000)
         }
     }
 
@@ -62,20 +62,20 @@ function Login() {
                     <div className="loginForm">
                         <form>
                             <label>Username:</label>
-                            <input className ='name' type="text" placeholder="Enter your name" value={userName}
+                            <input className='name' type="text" placeholder="Enter your name" value={userName}
                                 title="Username can be your Email or Contact number"
                                 onChange={(e) => (setUserName(e.target.value))} /><br />
 
                             <label>Password:</label>
-                            <input className ='name' type="password" placeholder="Enter your Password" value={userPassword}
+                            <input className='name' type="password" placeholder="Enter your Password" value={userPassword}
                                 title="Password should be strong with number, Uppercase and strong characters"
                                 onChange={(e) => (setUserPassword(e.target.value))} />
                         </form>
-
+                        {showMessage && <div className="success"> Login Successfull!</div>}
                         <div>
                             <button className="submit" type="submit" onClick={handleLoginSubmit}>Submit</button>
                         </div>
-                        {showMessage && <div className="success"> Login Successfull!</div>}
+
                     </div>
                 )}
 
@@ -93,7 +93,7 @@ function Login() {
                             <label>Password:</label>
                             <input type="password" placeholder="Enter your Password" value={userPassword}
                                 title="Password should be strong with number, Uppercase and strong characters"
-                                onChange={(e) => (setUserPassword(e.target.value))} /><br/>
+                                onChange={(e) => (setUserPassword(e.target.value))} /><br />
 
                             <label>Email</label>
                             <input type="text" placeholder="Enter your Mail id" value={userEmail}

@@ -7,10 +7,12 @@ function Footer() {
         <div className="mainFooter">
             <div className="iconFooter">
                 <h2 className="follow">Follow on</h2>
+                <div className='lastIcons'>
                 <span className='icon'> <FaFacebook/> </span>
                 <span className='icon'> <FaFacebookMessenger/></span>
                <span className='icon'>  <FaEnvelope/></span>
                 <span className='icon'> <FaLinkedin/></span>
+                </div>
                 <h3 className="certified">© 2025 All Rights Reserved. Design by Jyoti Patel</h3>
             </div>
         </div>

@@ -112,11 +112,13 @@ a {
   margin-top: 53px;
   box-shadow: 13px 11px 11px rgba(0, 0, 0, 1.4);
   border-radius: 109px;
+      display: inline-table;
 }
 
 .mainFooter {
-  position: sticky;
-  bottom: 0;
+     position: fixed;
+    bottom: 0;
+    width: 100%;
 }
 
 body {
@@ -126,8 +128,12 @@ body {
 
 .iconFooter {
   background-color: #504f4f;
-  margin-top: -20px;
+  margin-top: 12px;
   height: 89px;
+}
+
+.itemName{
+  margin-top:24px;
 }
 
 .follow {
@@ -138,7 +144,7 @@ body {
 }
 
 .certified {
-  margin-top: -1px;
+  margin-top: 9px;
   color: white;
   font-size: 12px;
   font-family: cursive;
@@ -157,7 +163,7 @@ body {
 
 .leftClick {
   height: 43px;
-  width: 42px;
+padding: 14px;
   background-color: lightgrey;
   border: none;
   margin-top: 186px;
@@ -356,5 +362,12 @@ border-radius: 20px;
 }
 
 .success{
-  color:greenyellow;
+ color: greenyellow;
+    margin-left: 27px;
+    font-size: 21px;
+}
+
+.lastIcons{
+  display: flex;
+  justify-content: center;
 }

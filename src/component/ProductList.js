@@ -21,7 +21,7 @@ function ProductList() {
             {products.slice(index, index + itemPerPage).map((item) => (
                 <div className='card' key={item.id}>
                     <img className='image' src={item.image} />
-                    <h3>{item.name}</h3>
+                    <h3 className="itemName">{item.name}</h3>
                     {/* <p>Ingredients: {item.ingredients}</p> */}
                     <p><b>Preparation Time:</b> {item.prepTimeMinutes} seconds</p>
                     <p><b>Servings:</b> {item.servings}</p>
